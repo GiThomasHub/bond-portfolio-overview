@@ -1,0 +1,14 @@
+line-length = 140
+target-version = "py312"
+
+[lint]
+# E/F Fehler, I Importe, B typische Fallen, S Sicherheit, UP moderne Schreibweise
+select = ["E", "F", "I", "B", "S", "UP"]
+ignore = ["E501"] # Zeilenlänge regelt ruff format
+
+[lint.per-file-ignores]
+# assert, erfundene Passwörter und der Aufruf von node gehören in Tests
+"test/**" = ["S101", "S105", "S106", "S107", "S603", "S607"]
+
+[format]
+quote-style = "single"

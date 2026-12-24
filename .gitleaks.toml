@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Supabase Publishable Key: für den Browser bestimmt, steht in src/config.js"
+regexes = ['''^sb_publishable_[A-Za-z0-9_-]+$''']

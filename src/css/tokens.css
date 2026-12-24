@@ -1,0 +1,54 @@
+/* Farben, Schrift, Formen nach Material Design 3 (Rollennamen aus m3-web-ui). Quellfarbe: Petrol.
+   Jede Farbe hat einen Wert für hell und dunkel. Kontrast geprüft mit check_contrast.py aus web-ui-toolkit. */
+:root {
+  color-scheme: light dark;
+
+  --md-sys-color-primary: light-dark(#0B5C56, #8AD3CA);
+  --md-sys-color-on-primary: light-dark(#FFFFFF, #003733);
+  --md-sys-color-primary-container: light-dark(#CFE8E4, #0B4F4A);
+  --md-sys-color-on-primary-container: light-dark(#0A3F3B, #CFE8E4);
+
+  --md-sys-color-secondary: light-dark(#4A6361, #B1CCC9);
+  --md-sys-color-on-secondary: light-dark(#FFFFFF, #1C3533);
+  --md-sys-color-secondary-container: light-dark(#D6E5E3, #334B49);
+  --md-sys-color-on-secondary-container: light-dark(#1F3634, #D6E5E3);
+
+  --md-sys-color-tertiary: light-dark(#1F559C, #A9C7F5);
+  --md-sys-color-on-tertiary: light-dark(#FFFFFF, #0A2F60);
+  --md-sys-color-tertiary-container: light-dark(#D8E6F7, #21477A);
+  --md-sys-color-on-tertiary-container: light-dark(#1B4A87, #D8E6F7);
+
+  --md-sys-color-error: light-dark(#A3380A, #FFB694);
+  --md-sys-color-on-error: light-dark(#FFFFFF, #561D00);
+  --md-sys-color-error-container: light-dark(#FBE0CB, #4D2409);
+  --md-sys-color-on-error-container: light-dark(#5E2704, #FBE0CB);
+
+  --md-sys-color-surface: light-dark(#EEF3F3, #0E1716);
+  --md-sys-color-on-surface: light-dark(#12201F, #DDE7E6);
+  --md-sys-color-on-surface-variant: light-dark(#465856, #B4C4C2);
+  --md-sys-color-surface-container-lowest: light-dark(#FFFFFF, #141E1D);
+  --md-sys-color-surface-container: light-dark(#E7EEED, #1A2524);
+  --md-sys-color-surface-container-highest: light-dark(#E1E9E8, #2A3635);
+  --md-sys-color-outline: light-dark(#6C807E, #859896);
+  --md-sys-color-outline-variant: light-dark(#D3DDDC, #364443);
+  --md-sys-color-inverse-surface: light-dark(#273533, #DDE7E6);
+  --md-sys-color-inverse-on-surface: light-dark(#EBF2F1, #273533);
+  --md-sys-color-inverse-primary: light-dark(#8AD3CA, #0B5C56);
+
+  /* Navigation und Markenfläche bleiben in beiden Modi dunkel */
+  --app-brand: light-dark(#0A3F3B, #071C1A);
+  --app-on-brand: #E3F0EE;
+  --app-brand-line: #8AD3CA;
+  --app-brand-dot: #FFFFFF;
+  --app-brand-tint: rgb(255 255 255 / .13);
+  --app-brand-selected: #CFE8E4;
+  --app-on-brand-selected: #0A3F3B;
+
+  /* Windows zuerst: Segoe UI */
+  --app-font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+  --radius-full: 999px;
+}

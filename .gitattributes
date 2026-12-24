@@ -1,0 +1,2 @@
+# Auch unter Windows LF, sonst laufen die Bash-Skripte nicht
+* text=auto eol=lf
