@@ -40,6 +40,6 @@ repos:
       - id: check-repo
         name: Keine Portfolios, Bloomberg-Daten oder Schlüssel
         entry: node scripts/check-repo.mjs
-        language: node
+        language: system
         pass_filenames: false
         always_run: true
