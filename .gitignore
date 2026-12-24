@@ -1,0 +1,31 @@
+# Daten gehören nie ins Repo: Portfolios, Bondlisten, Bloomberg-Werte
+/data/
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+*.parquet
+*.sqlite*
+*.db
+
+# Schlüssel
+.env
+.env.*
+!.env.example
+
+# Erzeugtes und Lokales
+/src/version.json
+/shots/
+node_modules/
+__pycache__/
+.ruff_cache/
+.venv/
+.claude/settings.local.json
+supabase/.temp/
+supabase/.branches/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+*.log
