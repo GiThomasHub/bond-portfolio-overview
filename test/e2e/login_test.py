@@ -7,6 +7,7 @@ Braucht: pip install -r test/e2e/requirements.txt und ein installiertes Google C
 import argparse
 import functools
 import http.server
+import re
 import shutil
 import subprocess
 import sys
@@ -367,6 +368,10 @@ def main():
             shutil.copytree(REPO / folder, Path(tmp, 'repo', folder))
         site = Path(tmp, 'site')
         shutil.copytree(REPO / 'src', site / 'roh')
+        # Unverbunden, auch wenn das Repo schon mit einem echten Projekt verbunden ist
+        config = site / 'roh' / 'config.js'
+        unset = re.sub(r"(SUPABASE_URL: ')[^']*", r'\1https://YOUR-PROJECT-REF.supabase.co', config.read_text(encoding='utf-8'))
+        config.write_text(unset, encoding='utf-8')
         subprocess.run(['node', 'scripts/configure.mjs', SUPABASE, KEY], cwd=Path(tmp, 'repo'), check=True, stdout=subprocess.DEVNULL)
         shutil.copytree(Path(tmp, 'repo', 'src'), site / 'app')
         (site / 'rahmen').mkdir()
